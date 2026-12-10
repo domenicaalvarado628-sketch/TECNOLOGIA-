@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tecnología de Redes | Unidad 1</title>
+<style>
+:root{--navy:#10243d;--blue:#1769aa;--cyan:#27b6c8;--light:#eef6fc;--ink:#203047;--muted:#607187;--white:#fff;--gold:#ffc857}
+*{box-sizing:border-box;scroll-behavior:smooth}
+body{margin:0;font-family:Arial,Helvetica,sans-serif;background:#f4f7fb;color:var(--ink);line-height:1.65}
+header{background:linear-gradient(125deg,#10243d,#1769aa 65%,#27b6c8);color:white;padding:58px 20px 48px;text-align:center}
+header .tag{display:inline-block;border:1px solid #ffffff80;border-radius:30px;padding:6px 15px;font-size:13px;letter-spacing:1px}
+header h1{font-size:clamp(32px,6vw,54px);margin:18px 0 8px}
+header p{max-width:760px;margin:0 auto;color:#eaf7ff;font-size:17px}
+.student{margin:25px auto 0;max-width:700px;background:#ffffff18;border:1px solid #ffffff55;border-radius:14px;padding:14px}
+.student span{display:inline-block;margin:4px 12px}
+nav{position:sticky;top:0;z-index:10;background:var(--navy);display:flex;justify-content:center;flex-wrap:wrap;gap:5px;padding:10px}
+nav a{color:white;text-decoration:none;padding:9px 13px;border-radius:8px;font-size:14px}
+nav a:hover{background:#ffffff25}
+main{max-width:1100px;margin:28px auto;padding:0 18px}
+section{background:white;border-radius:18px;padding:28px;margin:22px 0;box-shadow:0 5px 22px #18304a0d;scroll-margin-top:80px}
+h2{color:var(--navy);font-size:27px;margin:0 0 14px;border-bottom:3px solid var(--cyan);padding-bottom:10px}
+h3{color:var(--blue);margin:18px 0 8px}
+.lead{font-size:17px;color:#40536a}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:15px;margin-top:17px}
+.card{background:var(--light);border:1px solid #dceaf5;border-radius:13px;padding:17px}
+.card h3{margin-top:0}
+.icon{font-size:27px}
+.diagram{background:#f0f8ff;border:1px dashed #8bbbdc;border-radius:14px;padding:18px;margin:18px 0;text-align:center}
+.nodes{display:flex;justify-content:center;align-items:center;gap:10px;flex-wrap:wrap}
+.node{background:white;border:2px solid var(--blue);border-radius:11px;padding:12px 15px;min-width:105px;font-weight:bold;color:var(--navy)}
+.line{font-size:22px;color:var(--cyan);font-weight:bold}
+.note{background:#fff8e7;border-left:5px solid var(--gold);padding:13px 16px;border-radius:8px;margin:15px 0}
+table{width:100%;border-collapse:collapse;margin:16px 0;font-size:14px}
+th{background:var(--navy);color:white;text-align:left}
+th,td{padding:12px;border:1px solid #d8e2ec;vertical-align:top}
+tr:nth-child(even){background:#f3f8fc}
+.pill{display:inline-block;background:#dff6f7;color:#075b68;padding:3px 9px;border-radius:20px;font-size:12px;font-weight:bold}
+footer{text-align:center;background:var(--navy);color:#dceaf5;padding:28px 15px;margin-top:35px}
+footer a{color:#8fe8f0}
+.top{display:inline-block;margin-top:10px;color:#bcecf2}
+ul{padding-left:22px}
+@media(max-width:650px){section{padding:20px 16px}nav a{font-size:12px;padding:8px}table{display:block;overflow-x:auto;white-space:normal}}
+</style>
+</head>
+<body>
+<header id="inicio">
+  <span class="tag">UNIDAD 1 · INFORMÁTICA</span>
+  <h1>TECNOLOGÍA DE REDES</h1>
+  <p>Conectando dispositivos, compartiendo información y comunicando al mundo.</p>
+  <div class="student">
+    <span><b>Estudiante:</b> ____________________</span>
+    <span><b>Curso:</b> ____________________</span>
+    <span><b>Docente:</b> ____________________</span>
+  </div>
+</header>
+<nav aria-label="Navegación principal">
+  <a href="#inicio">Inicio</a><a href="#lan">Redes LAN</a><a href="#escala">Por escala</a><a href="#transmision">Por transmisión</a><a href="#conclusion">Conclusión</a>
+</nav>
+<main>
+<section>
+<h2>Introducción: ¿Qué es una red LAN?</h2>
+<p class="lead">Una red informática es un conjunto de dispositivos conectados entre sí para intercambiar datos y compartir recursos, como archivos, impresoras y acceso a Internet.</p>
+<p>Una <b>red LAN (Local Area Network o red de área local)</b> conecta equipos dentro de un espacio limitado, por ejemplo una casa, un laboratorio, una oficina o una institución educativa. Puede utilizar cables Ethernet o conexiones inalámbricas Wi-Fi.</p>
+<div class="diagram">
+  <b>Ejemplo de una red LAN escolar</b>
+  <div class="nodes" style="margin:18px 0">
+    <div class="node">💻 Computadora</div><div class="line">↔</div>
+    <div class="node">🔀 Switch</div><div class="line">↔</div>
+    <div class="node">🖨️ Impresora</div>
+  </div>
+  <div class="nodes"><div class="node">📱 Celular</div><div class="line">↔</div><div class="node">📶 Punto de acceso</div><div class="line">↔</div><div class="node">🌐 Router</div></div>
+  <small>Esquema ilustrativo de dispositivos que comparten una red.</small>
+</div>
+</section>
+
+<section id="lan">
+<h2>Sección 1. Características de las redes LAN</h2>
+<div class="grid">
+ <article class="card"><div class="icon">🔒</div><h3>Seguridad</h3><p>Protege la información mediante contraseñas, permisos de usuario, cifrado y reglas de acceso. Así se evita que personas no autorizadas utilicen los recursos de la red.</p></article>
+ <article class="card"><div class="icon">🛠️</div><h3>Mantenimiento</h3><p>Consiste en revisar cables, conectores, equipos y programas; actualizar dispositivos y solucionar fallas para mantener la red funcionando correctamente.</p></article>
+ <article class="card"><div class="icon">⚡</div><h3>Velocidad de transferencia</h3><p>Es la rapidez con la que se envían datos. En una red Ethernet se pueden alcanzar velocidades de 1 Gbps o más, según los equipos y el cable utilizado. El cable Cat 6A admite hasta 10 Gbps en distancias de hasta 100 metros bajo las condiciones correspondientes.</p></article>
+ <article class="card"><div class="icon">➕</div><h3>Escalabilidad horizontal</h3><p>Permite ampliar la red agregando más computadoras, impresoras, puntos de acceso o switches sin tener que reemplazar toda la infraestructura.</p></article>
+ <article class="card"><div class="icon">🌍</div><h3>Conectividad al exterior</h3><p>Una LAN puede conectarse a otras redes y a Internet mediante un router o equipo de enlace. Esto permite comunicarse con usuarios y servicios externos.</p></article>
+</div>
+<div class="note"><b>Recuerda:</b> la velocidad real depende del cableado, las tarjetas de red, los switches, el router y el servicio contratado.</div>
+</section>
+
+<section id="escala">
+<h2>Sección 2. Clasificación por escala (dispersión)</h2>
+<p>Las redes se clasifican según el espacio geográfico que cubren. Un <b>nodo</b> es cualquier dispositivo conectado a una red que puede enviar, recibir o reenviar información; por ejemplo, una computadora, un teléfono, una impresora o un router.</p>
+<div class="grid">
+ <article class="card"><span class="pill">PAN</span><h3>Red de área personal</h3><p>Conecta dispositivos alrededor de una persona, a corta distancia. Un ejemplo es un teléfono enlazado con audífonos o un reloj inteligente mediante <b>Bluetooth</b>.</p><div class="diagram">📱 <span class="line">↔ Bluetooth ↔</span> 🎧</div></article>
+ <article class="card"><span class="pill">LAN / WLAN</span><h3>Red local / inalámbrica</h3><p>La LAN conecta equipos en un área pequeña. La WLAN es una LAN inalámbrica que utiliza Wi-Fi. Los <b>puntos de acceso</b> permiten que celulares y computadoras se conecten sin cable.</p><div class="diagram">💻 ↔ 📶 Punto de acceso ↔ 🌐</div></article>
+ <article class="card"><span class="pill">WAN</span><h3>Red de área amplia</h3><p>Conecta redes que están en lugares geográficos distantes, como sucursales de una empresa ubicadas en distintas ciudades o países.</p><div class="diagram">🏢 Ciudad A <span class="line">↔</span> 🌐 <span class="line">↔</span> 🏢 Ciudad B</div></article>
+ <article class="card"><span class="pill">WWAN</span><h3>Red inalámbrica de área amplia</h3><p>Ofrece conectividad inalámbrica en zonas extensas mediante redes móviles celulares, como 4G y 5G. Permite que los dispositivos se conecten mientras se desplazan.</p><div class="diagram">📱 <span class="line">↔</span> 📡 Antena celular</div></article>
+ <article class="card"><span class="pill">MAN / WMAN</span><h3>Red de área metropolitana</h3><p>Una MAN conecta varias redes dentro de una ciudad o zona metropolitana. Una WMAN realiza esa conexión mediante tecnologías inalámbricas.</p><div class="diagram">🏫 <span class="line">↔</span> 🏥 <span class="line">↔</span> 🏢</div></article>
+ <article class="card"><span class="pill">GAN</span><h3>Red de área global</h3><p>Interconecta redes a escala mundial. Internet es el ejemplo más conocido de una infraestructura global que permite comunicar dispositivos y redes de diferentes países.</p><div class="diagram">🌎 <span class="line">↔</span> 🌍 <span class="line">↔</span> 🌏</div></article>
+ <article class="card"><span class="pill">VPN</span><h3>Red privada virtual</h3><p>Crea una conexión lógica protegida sobre una red pública o compartida. Puede cifrar el tráfico para que los datos viajen con mayor privacidad.</p>
+ <p><b>Tipos principales:</b></p><ul><li><b>Acceso remoto:</b> conecta a una persona con la red de una organización desde otro lugar.</li><li><b>Punto a punto:</b> enlaza dos redes, por ejemplo dos oficinas.</li><li><b>Intranet:</b> permite el acceso privado a recursos internos de una organización.</li><li><b>Extranet:</b> permite compartir determinados recursos con usuarios externos autorizados.</li></ul>
+ <p><b>Encapsulación:</b> consiste en envolver los datos dentro de otros paquetes para transportarlos a través de la conexión VPN.</p></article>
+</div>
+<table>
+<thead><tr><th>Tipo de red</th><th>Alcance aproximado</th><th>Ejemplo</th></tr></thead>
+<tbody>
+<tr><td>PAN</td><td>Alrededor de una persona</td><td>Teléfono y audífonos Bluetooth</td></tr>
+<tr><td>LAN / WLAN</td><td>Casa, aula u oficina</td><td>Red de un laboratorio escolar</td></tr>
+<tr><td>MAN / WMAN</td><td>Ciudad o zona metropolitana</td><td>Conexión entre edificios de una ciudad</td></tr>
+<tr><td>WAN / WWAN</td><td>Grandes regiones o países</td><td>Red empresarial entre ciudades o red móvil</td></tr>
+<tr><td>GAN</td><td>Escala mundial</td><td>Internet</td></tr>
+<tr><td>VPN</td><td>Depende de las redes que conecta</td><td>Acceso remoto seguro a una empresa</td></tr>
+</tbody>
+</table>
+</section>
+
+<section id="transmision">
+<h2>Sección 3. Clasificación por transmisión</h2>
+<p>Otra forma de clasificar las redes es observar cuántos dispositivos participan en la comunicación y cómo se distribuyen los datos.</p>
+<div class="grid">
+ <article class="card">
+  <h3>Conexión punto a punto</h3>
+  <p>Es un enlace directo entre dos dispositivos o extremos. La información se envía desde un origen hacia un destino específico; en una comunicación de red puede utilizarse <b>unicast</b>.</p>
+  <p>Puede realizarse mediante cable o enlaces inalámbricos. Según la tecnología y las condiciones, existen enlaces inalámbricos de larga distancia que pueden llegar hasta 50 km.</p>
+  <div class="diagram"><div class="nodes"><div class="node">💻 Emisor</div><div class="line">⟷</div><div class="node">🖥️ Receptor</div></div><small>Un enlace entre dos extremos.</small></div>
+ </article>
+ <article class="card">
+  <h3>Conexión multipunto</h3>
+  <p>Un mismo enlace o medio de transmisión es compartido por varios dispositivos. Los equipos utilizan ese medio para comunicarse, de acuerdo con las reglas de acceso de la red.</p>
+  <div class="diagram"><div class="node">🔀 Medio compartido</div><div class="line">↙ ↓ ↘</div><div class="nodes"><div class="node">💻 Equipo 1</div><div class="node">🖥️ Equipo 2</div><div class="node">📱 Equipo 3</div></div><small>Varios dispositivos comparten el medio.</small></div>
+ </article>
+</div>
+<h3>Cuadro comparativo: punto a punto y multipunto</h3>
+<table>
+<thead><tr><th>Aspecto</th><th>Punto a punto</th><th>Multipunto</th></tr></thead>
+<tbody>
+<tr><td>Participantes</td><td>Dos extremos del enlace.</td><td>Varios dispositivos comparten el medio.</td></tr>
+<tr><td>Comunicación</td><td>Directa entre origen y destino.</td><td>Se comparte un canal o recurso de transmisión.</td></tr>
+<tr><td>Privacidad del enlace</td><td>El enlace está dedicado a esos dos extremos.</td><td>El medio es compartido y requiere controlar el acceso.</td></tr>
+<tr><td>Ejemplo</td><td>Enlace entre dos edificios.</td><td>Varios equipos conectados a un medio compartido.</td></tr>
+<tr><td>Semejanza</td><td colspan="2">Ambas permiten transmitir información entre dispositivos y necesitan medios y protocolos de comunicación.</td></tr>
+</tbody>
+</table>
+<div class="note"><b>Unicast:</b> forma de comunicación en la que un emisor envía información a un único destinatario.</div>
+</section>
+
+<section id="conclusion">
+<h2>Conclusión</h2>
+<p>La tecnología de redes permite conectar dispositivos y compartir información. Las redes LAN son importantes en espacios pequeños, mientras que PAN, MAN, WAN y GAN cubren diferentes escalas. También existen redes inalámbricas y VPN que facilitan la conexión y protegen la comunicación. Conocer sus características y formas de transmisión ayuda a elegir la red adecuada para cada necesidad.</p>
+<h3>Glosario básico</h3>
+<ul>
+<li><b>Nodo:</b> dispositivo que forma parte de una red.</li>
+<li><b>Protocolo:</b> conjunto de reglas para intercambiar información.</li>
+<li><b>Bluetooth:</b> tecnología inalámbrica de corto alcance.</li>
+<li><b>Punto de acceso:</b> equipo que permite conectar dispositivos inalámbricos a una red.</li>
+<li><b>Unicast:</b> envío de datos a un destinatario específico.</li>
+<li><b>Encapsulación:</b> proceso de incluir datos dentro de otra estructura de protocolo.</li>
+<li><b>Gbps:</b> gigabits por segundo, unidad de velocidad de transferencia.</li>
+</ul>
+</section>
+</main>
+<footer>
+ <b>TECNOLOGÍA DE REDES · UNIDAD 1</b>
+ <p> elaborado por:Domenica alvarado .</p>
+ <a class="top" href="#inicio">↑ Volver al inicio</a>
+</footer>
+</body>
+</html>
